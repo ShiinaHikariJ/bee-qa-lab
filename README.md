@@ -2,6 +2,8 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
+**[三方独立审查与交叉复审 · 17850ccf0cd5](reviews/17850ccf0cd5/README.md)**
+
 ## 第一次审查从这里开始
 
 **[完整研究背景与实验记录](BACKGROUND.md)** · [给外部 AI 的纯文本直链](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/BACKGROUND.md) · [分工、首轮任务与写作流程](collaboration/README.md)
