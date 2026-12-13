@@ -2,7 +2,9 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
-**[最新选题 · 三方联网调研、交叉审查与证据复议](research/2026-12-13-rag/README.md)** · [P02 先导设计](experiments/P02/design-v1.md) · [R12 输入复算](research/2026-12-13-rag/audit.md)
+**[P02 第一阶段结果 · 暂缓扩大实验](experiments/P02/results-v1.md)** · [逐题归因](experiments/P02/audit-v1/matrix.md) · [三方干预测试](experiments/P02/audit-v1/probes.md)
+
+[三方联网选题、交叉审查与证据复议](research/2026-12-13-rag/README.md) · [P02 先导设计](experiments/P02/design-v1.md) · [R12 输入复算](research/2026-12-13-rag/audit.md)
 
 [前次三方独立审查与交叉复审 · 17850ccf0cd5](reviews/17850ccf0cd5/README.md)
 
@@ -27,7 +29,7 @@
 
 | 编号 | 材料 | 状态 | 最需要回答的问题 |
 | --- | --- | --- | --- |
-| P02 | [跨来源数值与适用条件联合选证](experiments/P02/design-v1.md) · [文献核对](research/2026-12-13-rag/papers.md) | 已做离线排序诊断，新回答实验未运行 | 显示来源并简单排序后，比较条款口径还能减少误用吗？ |
+| P02 | [跨来源数值与适用条件联合选证](experiments/P02/design-v1.md) · [归因与三方审查](experiments/P02/results-v1.md) | 已完成档案诊断，未达到扩大条件 | 简单排序后还有多少独立、可修复的误用？ |
 | R12 | [背景增强对照结果](experiments/R12/results-v1.md) · [评审归档](experiments/R12/reviews/) | 探索实验已结束，待复核 | 哪些结论能从现有汇总数据得到支持？ |
 | P01 | [证据适用性实验草案](experiments/P01/design-v1.md) · [评审归档](experiments/P01/reviews/) | 征求设计意见，未运行 | 怎么区分没找到证据、证据不全和有证据却用错？ |
 
