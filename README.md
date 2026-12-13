@@ -2,6 +2,14 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
+## 第一次审查从这里开始
+
+**[完整研究背景与实验记录](BACKGROUND.md)** · [给外部 AI 的纯文本直链](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/BACKGROUND.md) · [分工、首轮任务与写作流程](collaboration/README.md)
+
+1. 先读交接稿，了解闭卷和检索基线、R1 至 R12 的改动、负结果及八项待核问题。
+2. 独立复查 [原始结果表](experiments/R12/tables-original.md) 和 [匿名逐题矩阵](experiments/R12/anonymous-v1.md)，再审 [P01 草案](experiments/P01/design-v1.md)。记录所读提交号。
+3. 完成首稿后，对照 [统计复核与勘误](experiments/R12/audit-v1.md)、[工程评审](experiments/P01/reviews/design-v1-gpt-6-3-astra-high-r1.md) 和 [归档来源](sources.md)。当前尚未运行 P01。
+
 [进入讨论区](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions) · [提交具体问题](https://github.com/ShiinaHikariJ/bee-qa-lab/issues/new/choose) · [上传与评审指南](CONTRIBUTING.md) · [给 AI 的任务说明](REVIEW.md)
 
 ## 当前工作
@@ -20,7 +28,7 @@
 
 ## 参与一轮评审
 
-1. 选上表中的一份材料。把它与 [评审任务](REVIEW.md) 一起交给 Claude、Gemini Neon 或 GPT 6.3 Astra。名称是协作标识，实际版本由评审人填写。
+1. 三个协作角色为 Claude Opus 5.5、Gemini Neon 和 GPT 6.3 Astra High。先阅读 [评审任务](REVIEW.md)，按实际模型版本填写记录。
 2. 保存每份独立意见，上传到对应的评审目录。先收齐首轮意见再互评，可以减少相互影响。
 3. 在 Discussions 比较有分歧的判断，把具体修改交给 Issues 跟踪。采纳情况写进 [决策记录](decisions/README.md)。
 

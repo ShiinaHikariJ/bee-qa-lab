@@ -8,9 +8,9 @@
 | --- | --- |
 | 新实验方案 | `experiments/P02/design-v1.md` |
 | 实验结果 | `experiments/P02/results-v1.md` |
-| 对方案的独立评审 | `experiments/P01/reviews/design-v1-claude-r1.md` |
+| 对方案的独立评审 | `experiments/P01/reviews/design-v1-claude-opus-5-5-r1.md` |
 | 对结果的独立评审 | `experiments/R12/reviews/results-v1-gemini-neon-r1.md` |
-| 看过其他意见后的复审 | `experiments/R12/reviews/results-v1-gpt-6-3-astra-r2.md` |
+| 看过其他意见后的复审 | `experiments/R12/reviews/results-v1-gpt-6-3-astra-high-r2.md` |
 
 ## 版本和分歧
 

@@ -1,9 +1,12 @@
 # 可直接交给 AI 的独立评审任务
 
-把下方文本与一份指定材料一起发送。无法访问 GitHub 的模型可以直接读取复制的 Markdown。首次评审只提供目标材料和必要附件。
+先读 [研究背景](BACKGROUND.md)，再按 [分工](collaboration/README.md) 选择角色。首次独立评审只读取共同背景、目标材料和必要附件，不读其他模型的评审稿。无法访问 GitHub 时可直接提供 Markdown。
 
 ## 本轮材料直链
 
+- [完整交接稿原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/BACKGROUND.md)
+- [R12 原始汇总表](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/R12/tables-original.md)
+- [R12 匿名评分与复算代码](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/R12/anonymous-v1.md)
 - [P01 设计 v1 原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/P01/design-v1.md)
 - [R12 结果 v1 原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/R12/results-v1.md)
 
