@@ -2,6 +2,8 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
+**[P01 两阶段结果 · 暂不租卡](experiments/P01/results-v1.md)** · [210 票逐题矩阵](experiments/P01/pilot-v1/votes.md) · [三方复审](experiments/P01/pilot-v1/reviews/)
+
 **[P02 第一阶段结果 · 暂缓扩大实验](experiments/P02/results-v1.md)** · [逐题归因](experiments/P02/audit-v1/matrix.md) · [三方干预测试](experiments/P02/audit-v1/probes.md)
 
 [三方联网选题、交叉审查与证据复议](research/2026-12-13-rag/README.md) · [P02 先导设计](experiments/P02/design-v1.md) · [R12 输入复算](research/2026-12-13-rag/audit.md)
@@ -14,7 +16,7 @@
 
 1. 先读交接稿，了解闭卷和检索基线、R1 至 R12 的改动、负结果及八项待核问题。
 2. 独立复查 [原始结果表](experiments/R12/tables-original.md) 和 [匿名逐题矩阵](experiments/R12/anonymous-v1.md)，再审 [P01 草案](experiments/P01/design-v1.md)。记录所读提交号。
-3. 完成首稿后，对照 [统计复核与勘误](experiments/R12/audit-v1.md)、[工程评审](experiments/P01/reviews/design-v1-gpt-6-3-astra-high-r1.md) 和 [归档来源](sources.md)。当前尚未运行 P01。
+3. 完成首稿后，对照 [统计复核与勘误](experiments/R12/audit-v1.md)、[工程评审](experiments/P01/reviews/design-v1-gpt-6-3-astra-high-r1.md) 和 [归档来源](sources.md)。随后核对 [P01 的两阶段诊断](experiments/P01/results-v1.md)。
 
 [进入讨论区](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions) · [提交具体问题](https://github.com/ShiinaHikariJ/bee-qa-lab/issues/new/choose) · [上传与评审指南](CONTRIBUTING.md) · [给 AI 的任务说明](REVIEW.md)
 
@@ -31,7 +33,7 @@
 | --- | --- | --- | --- |
 | P02 | [跨来源数值与适用条件联合选证](experiments/P02/design-v1.md) · [归因与三方审查](experiments/P02/results-v1.md) | 已完成档案诊断，未达到扩大条件 | 简单排序后还有多少独立、可修复的误用？ |
 | R12 | [背景增强对照结果](experiments/R12/results-v1.md) · [评审归档](experiments/R12/reviews/) | 探索实验已结束，待复核 | 哪些结论能从现有汇总数据得到支持？ |
-| P01 | [证据适用性实验草案](experiments/P01/design-v1.md) · [评审归档](experiments/P01/reviews/) | 征求设计意见，未运行 | 怎么区分没找到证据、证据不全和有证据却用错？ |
+| P01 | [证据适用性实验草案](experiments/P01/design-v1.md) · [评审归档](experiments/P01/reviews/) | [完成两阶段诊断](experiments/P01/results-v1.md)，原 8B 待复核 | 怎么区分没找到证据、证据不全和有证据却用错？ |
 
 ## 参与一轮评审
 
