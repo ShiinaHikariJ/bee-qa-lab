@@ -2,6 +2,13 @@
 
 把下方文本与一份指定材料一起发送。无法访问 GitHub 的模型可以直接读取复制的 Markdown。首次评审只提供目标材料和必要附件。
 
+## 本轮材料直链
+
+- [P01 设计 v1 原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/P01/design-v1.md)
+- [R12 结果 v1 原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/R12/results-v1.md)
+
+## 首轮提示词
+
 > 请独立审查随附的养蜂知识问答实验材料，用中文输出一份可直接保存的 Markdown。开头填写实验编号、目标文件与版本、实际模型名、日期和已阅读的资料。若无法读取某份材料，请明确说明。不要虚构运行结果、补造参考文献或把建议描述成已完成的实验。
 >
 > 审设计时，检查研究问题能否被推翻，对照是否只改变目标变量，出题或标注是否泄漏，统计单位是否与划分方式一致。指出最值得先做的低成本验证，并写明什么结果会让你建议停止。

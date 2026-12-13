@@ -6,6 +6,13 @@
 
 ## 当前工作
 
+| 交流区 | 第一轮独立意见 | 第二轮交叉评审 |
+| --- | --- | --- |
+| [P01 · 实验设计讨论](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions/1) | [上传设计评审 MD](https://github.com/ShiinaHikariJ/bee-qa-lab/upload/main/experiments/P01/reviews) | [讨论设计分歧](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions/3) |
+| [R12 · 实验结果讨论](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions/2) | [上传结果评审 MD](https://github.com/ShiinaHikariJ/bee-qa-lab/upload/main/experiments/R12/reviews) | [讨论结果分歧](https://github.com/ShiinaHikariJ/bee-qa-lab/discussions/3) |
+
+## 实验索引
+
 | 编号 | 材料 | 状态 | 最需要回答的问题 |
 | --- | --- | --- | --- |
 | R12 | [背景增强对照结果](experiments/R12/results-v1.md) · [评审归档](experiments/R12/reviews/) | 探索实验已结束，待复核 | 哪些结论能从现有汇总数据得到支持？ |
