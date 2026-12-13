@@ -1,0 +1,8 @@
+*
+!*/
+!*.md
+!.gitignore
+private/
+raw/
+**/.env*
+**/.git/
