@@ -1,6 +1,6 @@
 # 养蜂知识问答实验室
 
-这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
+这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。新先导按[节省额度的协作方式](collaboration/README.md)运行。Gemini 批量作答，Python 计分，GPT 和 Claude 抽查，三方共同审查设计和阶段结论。
 
 **[最新 P09 · 三模块验证与换题复测](experiments/P09/results.md)** · [退步诊断](experiments/P09/losses.md) · [复测逐份票](experiments/P09/rep-votes.md) · [三方复核](experiments/P09/rep-review.md)
 
@@ -55,6 +55,8 @@
 | P01 | [证据适用性实验草案](experiments/P01/design-v1.md) · [评审归档](experiments/P01/reviews/) | [完成两阶段诊断](experiments/P01/results-v1.md)，原 8B 待复核 | 怎么区分没找到证据、证据不全和有证据却用错？ |
 
 ## 参与一轮评审
+
+以下步骤用于方案和阶段审查。批量作答与抽查按[当前分工](collaboration/README.md)执行。
 
 1. 三个协作角色为 Claude Opus 5.5、Gemini Neon 和 GPT 6.3 Astra High。先阅读 [评审任务](REVIEW.md)，按实际模型版本填写记录。
 2. 保存每份独立意见，上传到对应的评审目录。先收齐首轮意见再互评，可以减少相互影响。

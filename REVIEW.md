@@ -2,7 +2,9 @@
 
 先读 [研究背景](BACKGROUND.md)，再按 [分工](collaboration/README.md) 选择角色。首次独立评审只读取共同背景、目标材料和必要附件，不读其他模型的评审稿。无法访问 GitHub 时可直接提供 Markdown。
 
-## 本轮材料直链
+新先导只阅读所分配阶段的必要材料。下方原始任务供历史复核使用，日常抽查不需通读所有资料。
+
+## 历史材料直链
 
 - [完整交接稿原文](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/BACKGROUND.md)
 - [R12 原始汇总表](https://raw.githubusercontent.com/ShiinaHikariJ/bee-qa-lab/main/experiments/R12/tables-original.md)
