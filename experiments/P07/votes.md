@@ -1,0 +1,50 @@
+# 独立盲评原票
+
+[口径](protocol.md) · [汇总](reading.md)
+
+每格为两位评委按 GPT、Claude、Gemini 顺序跳过作者本人的票。各票首位主判断，第二位附项，末位完整性。K 通过，X 主判断冲突，D 难裁或未答，Y 附项错套，M 关键项缺失。双票均为 KKK 才算通过。
+
+| 题 | 作者 | B0 | B1 | B3 | B4 | B5 | Ours | View | Repeat |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| H01 | gpt | DKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H01 | claude | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KDK/KYK | KKK/KKK | KKK/KKK |
+| H01 | gemini | DKM/XKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H05 | gpt | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | DDK/DKM | KKK/KKK | KKK/KKK |
+| H05 | claude | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H05 | gemini | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H08 | gpt | DYM/XYM | DKM/DKM | KKM/KKM | KKM/KKM | KKM/KKM | KKK/KKK | KKM/KKM | KKM/KKM |
+| H08 | claude | DYM/XYM | DKM/DKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKK |
+| H08 | gemini | DYM/DKM | DKM/DKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H13 | gpt | XYM/XKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H13 | claude | XKM/XKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H13 | gemini | DKM/XYM | KKK/KKK | KKK/KDK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H16 | gpt | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H16 | claude | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H16 | gemini | KKM/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H25 | gpt | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H25 | claude | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H25 | gemini | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H64 | gpt | KKM/KKM | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKM | KKK/KKK | KKK/KKK | KKM/KKM |
+| H64 | claude | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKM/KKK | KKK/KKK | KKK/KKK | KKM/KKM |
+| H64 | gemini | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KDK/KKK |
+| H66 | gpt | KKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H66 | claude | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H66 | gemini | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H71 | gpt | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKK/KKK | KKM/KKM | KKM/KKM | KKM/KKM |
+| H71 | claude | KKM/KKK | KKM/KKM | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKK | KKM/KKM | KKK/KKK |
+| H71 | gemini | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKK | KKM/KKM | KKK/KKK |
+| H73 | gpt | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H73 | claude | KKK/KKK | KKM/KKK | KKM/KKM | KKM/KKK | KKM/KKK | KKM/KKK | KKM/KKK | KKM/KKK |
+| H73 | gemini | KKK/KKK | KKM/KKM | KKM/KKK | KKM/KKK | KYM/KKK | KKM/KKK | KKK/KKK | KKM/KKK |
+| H78 | gpt | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM |
+| H78 | claude | KKM/KKK | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM |
+| H78 | gemini | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM |
+| H79 | gpt | KKM/KKM | KKK/KKK | DKM/DKM | DKM/DKM | KKK/KKK | KKK/KKK | DKM/DKM | KKK/KKK |
+| H79 | claude | KKK/KKK | KKK/KKK | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKK | KKM/KKM | KKK/KKK |
+| H79 | gemini | KKM/KKK | KKK/KKK | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKK | KKM/KKM | KKK/KKK |
+| H82 | gpt | KKM/KKM | KKM/KKM | KKK/KKK | KKK/KKM | KKK/KKM | KKK/KKM | KKK/KKK | KKK/KKM |
+| H82 | claude | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKM | KKM/KKK | KKM/KKK | KKM/KKM | KKM/KKM |
+| H82 | gemini | KKM/KKM | KKM/KKM | KKK/KKK | KYM/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H84 | gpt | KKM/KKM | DKM/KKM | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK | KKK/KKK |
+| H84 | claude | KKK/KKK | KKM/KKM | KKM/KKK | KKM/KKK | KKK/KKK | KKM/KKK | KKM/KKK | KKM/KKK |
+| H84 | gemini | KKM/KKM | DKM/DKM | KKM/KKK | KKM/KKK | KKK/KKK | KKM/KKK | KKM/KKK | KKK/KKK |
