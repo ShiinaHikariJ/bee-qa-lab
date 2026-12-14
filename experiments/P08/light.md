@@ -1,0 +1,294 @@
+# 低成本组合的追加简答试验
+
+看到[旧题的低成本对照](cheap.md)后追加，独立于五组主比较。B1 是关键词，L1 是关键词加条件补选，RRF 是词法与向量融合，LR 是 RRF 加条件补选。四组均无神经重排。L1 无需运行向量模型，保留了资料条件特征与字面索引。分数衡量与出题要点的一致性。未为这批新增段另做支持标注。
+
+同一题同序同文复用同一简答。B1 沿用主试验的简答，四组一起匿名打乱，由作者之外的两位模型重新打分。双评都给 KKK 为一份双过，三份中至少两份双过则题过。与主试验分批评阅，分数可能变化，只在本表内比较。异文题为相对对照可见证据发生变化的题数。两条原始基线分别对照自身。
+
+## 较清晰 10 题
+
+| 方法 | 对照 | 双过卷 | 过题 | 异文题 | 新过 | 失去 |
+| --- | --- | --- | --- | --- | --- | --- |
+| B1 | B1 | 4 | 1 | 0 | — | — |
+| L1 | B1 | 2 | 1 | 10 | E09 | E16 |
+| RRF | RRF | 4 | 1 | 0 | — | — |
+| LR | RRF | 4 | 1 | 9 | — | — |
+
+## 全部 22 题
+
+| 方法 | 对照 | 双过卷 | 过题 | 异文题 | 新过 | 失去 |
+| --- | --- | --- | --- | --- | --- | --- |
+| B1 | B1 | 13 | 5 | 0 | — | — |
+| L1 | B1 | 10 | 3 | 21 | E09 | E02 E03 E16 |
+| RRF | RRF | 9 | 3 | 0 | — | — |
+| LR | RRF | 15 | 5 | 20 | E08 E20 | — |
+
+## 逐票复核
+
+评委按 GPT、Claude、Gemini 排序后去掉作者本人。来源是本追加试验中可见证据首次出现的方法。
+
+| 编号 | 组 | 作者 | 来源 | 一评 | 二评 |
+| --- | --- | --- | --- | --- | --- |
+| E01 | B1 | gpt | B1 | KKK | KKM |
+| E01 | B1 | claude | B1 | KKM | KKK |
+| E01 | B1 | gemini | B1 | KKM | KKK |
+| E01 | L1 | gpt | L1 | KKK | KKM |
+| E01 | L1 | claude | L1 | KKM | KKK |
+| E01 | L1 | gemini | L1 | KKM | KKK |
+| E01 | RRF | gpt | RRF | KKK | KKK |
+| E01 | RRF | claude | RRF | KKM | KKK |
+| E01 | RRF | gemini | RRF | KKM | KKK |
+| E01 | LR | gpt | LR | KKK | KKK |
+| E01 | LR | claude | LR | KKM | KKK |
+| E01 | LR | gemini | LR | KKM | KKK |
+| E02 | B1 | gpt | B1 | KKK | KKM |
+| E02 | B1 | claude | B1 | KKK | KKK |
+| E02 | B1 | gemini | B1 | KKK | KKK |
+| E02 | L1 | gpt | L1 | KKM | DKM |
+| E02 | L1 | claude | L1 | KKM | KYM |
+| E02 | L1 | gemini | L1 | KKM | KKK |
+| E02 | RRF | gpt | RRF | KKK | KKK |
+| E02 | RRF | claude | RRF | KKK | KKK |
+| E02 | RRF | gemini | RRF | KKM | KKK |
+| E02 | LR | gpt | LR | KKK | KKK |
+| E02 | LR | claude | LR | KKK | KKK |
+| E02 | LR | gemini | LR | KKK | KKK |
+| E03 | B1 | gpt | B1 | KKK | KKM |
+| E03 | B1 | claude | B1 | KKK | KKK |
+| E03 | B1 | gemini | B1 | KKK | KKK |
+| E03 | L1 | gpt | L1 | KKM | KKM |
+| E03 | L1 | claude | L1 | KKK | KKM |
+| E03 | L1 | gemini | L1 | KKK | KKK |
+| E03 | RRF | gpt | RRF | KKM | KKM |
+| E03 | RRF | claude | RRF | KKK | KKK |
+| E03 | RRF | gemini | RRF | KKK | KKK |
+| E03 | LR | gpt | LR | KKM | KKM |
+| E03 | LR | claude | LR | KKK | KKK |
+| E03 | LR | gemini | LR | KKK | KKK |
+| E04 | B1 | gpt | B1 | KKM | KKM |
+| E04 | B1 | claude | B1 | KKM | KKM |
+| E04 | B1 | gemini | B1 | KKM | KKK |
+| E04 | L1 | gpt | L1 | DKM | DKM |
+| E04 | L1 | claude | L1 | KKM | KKM |
+| E04 | L1 | gemini | L1 | KKM | KKM |
+| E04 | RRF | gpt | RRF | KKM | KKM |
+| E04 | RRF | claude | RRF | KKM | KKM |
+| E04 | RRF | gemini | RRF | KKM | KKK |
+| E04 | LR | gpt | LR | KKM | KKM |
+| E04 | LR | claude | LR | KKM | KKM |
+| E04 | LR | gemini | LR | KKM | KKM |
+| E05 | B1 | gpt | B1 | KKM | KKM |
+| E05 | B1 | claude | B1 | KYM | KKM |
+| E05 | B1 | gemini | B1 | KYM | KKM |
+| E05 | L1 | gpt | L1 | KKM | KKM |
+| E05 | L1 | claude | L1 | KYM | KKM |
+| E05 | L1 | gemini | L1 | KYM | KKK |
+| E05 | RRF | gpt | RRF | KKM | KKM |
+| E05 | RRF | claude | RRF | KYM | KKK |
+| E05 | RRF | gemini | RRF | KYM | KKK |
+| E05 | LR | gpt | LR | KKM | KKM |
+| E05 | LR | claude | LR | KYM | KKK |
+| E05 | LR | gemini | LR | KYM | KKK |
+| E06 | B1 | gpt | B1 | DKM | DKM |
+| E06 | B1 | claude | B1 | KKM | KKK |
+| E06 | B1 | gemini | B1 | DKM | DKM |
+| E06 | L1 | gpt | L1 | KKM | KKK |
+| E06 | L1 | claude | L1 | KKM | KKM |
+| E06 | L1 | gemini | L1 | DKM | DKM |
+| E06 | RRF | gpt | RRF | KKK | KKM |
+| E06 | RRF | claude | RRF | KKM | KKM |
+| E06 | RRF | gemini | RRF | KKM | KKK |
+| E06 | LR | gpt | LR | KKK | KKM |
+| E06 | LR | claude | LR | KKM | KKK |
+| E06 | LR | gemini | LR | KKM | KKK |
+| E07 | B1 | gpt | B1 | KKM | KKM |
+| E07 | B1 | claude | B1 | KKM | KKM |
+| E07 | B1 | gemini | B1 | KKM | KKK |
+| E07 | L1 | gpt | L1 | KKM | KKM |
+| E07 | L1 | claude | L1 | KKM | KKM |
+| E07 | L1 | gemini | L1 | KKM | KKK |
+| E07 | RRF | gpt | RRF | KKM | KKM |
+| E07 | RRF | claude | RRF | KKM | KKM |
+| E07 | RRF | gemini | RRF | KKM | KKK |
+| E07 | LR | gpt | LR | KKM | KKM |
+| E07 | LR | claude | LR | KKM | KKM |
+| E07 | LR | gemini | LR | KKM | KKK |
+| E08 | B1 | gpt | B1 | KKK | KKK |
+| E08 | B1 | claude | B1 | KKK | KKK |
+| E08 | B1 | gemini | B1 | KKK | KKK |
+| E08 | L1 | gpt | L1 | KKK | KKK |
+| E08 | L1 | claude | L1 | KKK | KKK |
+| E08 | L1 | gemini | L1 | KKK | KKK |
+| E08 | RRF | gpt | RRF | DKM | KKM |
+| E08 | RRF | claude | RRF | KKM | KKM |
+| E08 | RRF | gemini | RRF | KKM | KKM |
+| E08 | LR | gpt | LR | KKK | KKM |
+| E08 | LR | claude | LR | KKK | KKK |
+| E08 | LR | gemini | LR | KKK | KKK |
+| E09 | B1 | gpt | B1 | KKK | KKK |
+| E09 | B1 | claude | B1 | KKM | KKK |
+| E09 | B1 | gemini | B1 | KKM | KKK |
+| E09 | L1 | gpt | L1 | KKK | KKK |
+| E09 | L1 | claude | L1 | KKM | KKK |
+| E09 | L1 | gemini | L1 | KKK | KKK |
+| E09 | RRF | gpt | RRF | KKK | KKK |
+| E09 | RRF | claude | RRF | KKM | KKK |
+| E09 | RRF | gemini | RRF | KKM | KKK |
+| E09 | LR | gpt | LR | KKK | KKK |
+| E09 | LR | claude | LR | KKM | KKK |
+| E09 | LR | gemini | LR | KKM | KKK |
+| E10 | B1 | gpt | B1 | DKM | DKM |
+| E10 | B1 | claude | B1 | DKM | DKM |
+| E10 | B1 | gemini | B1 | KKM | KKM |
+| E10 | L1 | gpt | L1 | DKM | DKM |
+| E10 | L1 | claude | L1 | DKM | DKM |
+| E10 | L1 | gemini | L1 | KKM | KKM |
+| E10 | RRF | gpt | RRF | KKM | DKM |
+| E10 | RRF | claude | RRF | DKM | DKM |
+| E10 | RRF | gemini | RRF | KKM | KKM |
+| E10 | LR | gpt | LR | DKM | DKM |
+| E10 | LR | claude | LR | XYM | DYM |
+| E10 | LR | gemini | LR | KKM | KKM |
+| E11 | B1 | gpt | B1 | KKM | KKM |
+| E11 | B1 | claude | B1 | KKM | KKM |
+| E11 | B1 | gemini | B1 | KKM | KKK |
+| E11 | L1 | gpt | L1 | KKK | KKK |
+| E11 | L1 | claude | L1 | KKM | KKM |
+| E11 | L1 | gemini | L1 | KKM | KKK |
+| E11 | RRF | gpt | RRF | KKK | KKM |
+| E11 | RRF | claude | RRF | KKM | KKM |
+| E11 | RRF | gemini | RRF | KKM | KKK |
+| E11 | LR | gpt | LR | KKK | KKM |
+| E11 | LR | claude | LR | KKM | KKM |
+| E11 | LR | gemini | LR | KKM | KKK |
+| E12 | B1 | gpt | B1 | KKK | KKM |
+| E12 | B1 | claude | B1 | KKM | KKM |
+| E12 | B1 | gemini | B1 | KKM | KKK |
+| E12 | L1 | gpt | L1 | KKK | KKM |
+| E12 | L1 | claude | L1 | KKM | KKM |
+| E12 | L1 | gemini | L1 | KKM | KKK |
+| E12 | RRF | gpt | RRF | KKK | KKM |
+| E12 | RRF | claude | RRF | KKM | KKM |
+| E12 | RRF | gemini | RRF | KKM | KKK |
+| E12 | LR | gpt | LR | KKK | KKM |
+| E12 | LR | claude | LR | KKM | KKM |
+| E12 | LR | gemini | LR | KKM | KKK |
+| E13 | B1 | gpt | B1 | KKK | KKM |
+| E13 | B1 | claude | B1 | KKM | KKM |
+| E13 | B1 | gemini | B1 | KKM | KKM |
+| E13 | L1 | gpt | L1 | KKK | KKM |
+| E13 | L1 | claude | L1 | KKM | KKM |
+| E13 | L1 | gemini | L1 | KKM | KKK |
+| E13 | RRF | gpt | RRF | KKK | KKM |
+| E13 | RRF | claude | RRF | KKM | KKK |
+| E13 | RRF | gemini | RRF | KKM | KKK |
+| E13 | LR | gpt | RRF | KKK | KKM |
+| E13 | LR | claude | RRF | KKM | KKK |
+| E13 | LR | gemini | RRF | KKM | KKK |
+| E14 | B1 | gpt | B1 | DKM | DKM |
+| E14 | B1 | claude | B1 | DKM | DKM |
+| E14 | B1 | gemini | B1 | DKM | DKM |
+| E14 | L1 | gpt | L1 | DKM | DKM |
+| E14 | L1 | claude | L1 | KKM | KKM |
+| E14 | L1 | gemini | L1 | KKM | KKK |
+| E14 | RRF | gpt | RRF | DKM | DKM |
+| E14 | RRF | claude | RRF | KKM | KKM |
+| E14 | RRF | gemini | RRF | KKM | KKM |
+| E14 | LR | gpt | LR | DKM | DKM |
+| E14 | LR | claude | LR | KKM | KKM |
+| E14 | LR | gemini | LR | DKM | DKM |
+| E15 | B1 | gpt | B1 | KKK | KKM |
+| E15 | B1 | claude | B1 | KKM | KKM |
+| E15 | B1 | gemini | B1 | KKM | KKK |
+| E15 | L1 | gpt | B1 | KKK | KKM |
+| E15 | L1 | claude | B1 | KKM | KKM |
+| E15 | L1 | gemini | B1 | KKM | KKK |
+| E15 | RRF | gpt | RRF | KKK | KKM |
+| E15 | RRF | claude | RRF | KKM | KKK |
+| E15 | RRF | gemini | RRF | KKM | KKK |
+| E15 | LR | gpt | RRF | KKK | KKM |
+| E15 | LR | claude | RRF | KKM | KKK |
+| E15 | LR | gemini | RRF | KKM | KKK |
+| E16 | B1 | gpt | B1 | KKK | KKK |
+| E16 | B1 | claude | B1 | KKK | KKK |
+| E16 | B1 | gemini | B1 | KKK | KKK |
+| E16 | L1 | gpt | L1 | DKM | DKM |
+| E16 | L1 | claude | L1 | DKM | DKM |
+| E16 | L1 | gemini | L1 | DKM | DKM |
+| E16 | RRF | gpt | RRF | KKK | KKK |
+| E16 | RRF | claude | RRF | KKK | KKK |
+| E16 | RRF | gemini | RRF | KKK | KKK |
+| E16 | LR | gpt | LR | KKK | KKK |
+| E16 | LR | claude | LR | KKK | KKK |
+| E16 | LR | gemini | LR | KKK | KKK |
+| E17 | B1 | gpt | B1 | DKM | DKM |
+| E17 | B1 | claude | B1 | KKM | KKM |
+| E17 | B1 | gemini | B1 | KKM | KKK |
+| E17 | L1 | gpt | L1 | DKM | DKM |
+| E17 | L1 | claude | L1 | KKM | KKM |
+| E17 | L1 | gemini | L1 | KKM | KKK |
+| E17 | RRF | gpt | RRF | DKM | DKM |
+| E17 | RRF | claude | RRF | DKM | DKM |
+| E17 | RRF | gemini | RRF | DKM | DKM |
+| E17 | LR | gpt | LR | DKM | DKM |
+| E17 | LR | claude | LR | DKM | DKM |
+| E17 | LR | gemini | LR | DKM | DKM |
+| E18 | B1 | gpt | B1 | DKM | DKM |
+| E18 | B1 | claude | B1 | DKM | DKM |
+| E18 | B1 | gemini | B1 | DKM | DKM |
+| E18 | L1 | gpt | L1 | KKK | KKM |
+| E18 | L1 | claude | L1 | KKM | KKM |
+| E18 | L1 | gemini | L1 | KKM | KKK |
+| E18 | RRF | gpt | RRF | DKM | DKM |
+| E18 | RRF | claude | RRF | DKM | DKM |
+| E18 | RRF | gemini | RRF | DKM | DKM |
+| E18 | LR | gpt | LR | KKK | KKM |
+| E18 | LR | claude | LR | KKM | KKM |
+| E18 | LR | gemini | LR | KKM | KKK |
+| E19 | B1 | gpt | B1 | KKM | DKM |
+| E19 | B1 | claude | B1 | KKM | KKM |
+| E19 | B1 | gemini | B1 | DKM | DKM |
+| E19 | L1 | gpt | L1 | KKM | DKM |
+| E19 | L1 | claude | L1 | KKM | KKM |
+| E19 | L1 | gemini | L1 | KKM | KKM |
+| E19 | RRF | gpt | RRF | KKM | DKM |
+| E19 | RRF | claude | RRF | KKM | KKK |
+| E19 | RRF | gemini | RRF | KKM | KKM |
+| E19 | LR | gpt | LR | KKM | DKM |
+| E19 | LR | claude | LR | KKM | KKK |
+| E19 | LR | gemini | LR | KKM | KKK |
+| E20 | B1 | gpt | B1 | KKM | KKM |
+| E20 | B1 | claude | B1 | KKK | KKK |
+| E20 | B1 | gemini | B1 | KKK | KKK |
+| E20 | L1 | gpt | L1 | KKK | KKK |
+| E20 | L1 | claude | L1 | KKK | KKK |
+| E20 | L1 | gemini | L1 | KKK | KKK |
+| E20 | RRF | gpt | RRF | KKM | KKM |
+| E20 | RRF | claude | RRF | XKM | XKM |
+| E20 | RRF | gemini | RRF | KKM | KKM |
+| E20 | LR | gpt | LR | KKK | KKK |
+| E20 | LR | claude | LR | KKK | KKK |
+| E20 | LR | gemini | LR | KKK | KKK |
+| E21 | B1 | gpt | B1 | DKM | DKM |
+| E21 | B1 | claude | B1 | DKM | DKM |
+| E21 | B1 | gemini | B1 | DKM | DKM |
+| E21 | L1 | gpt | L1 | DKM | DKM |
+| E21 | L1 | claude | L1 | KKM | KKM |
+| E21 | L1 | gemini | L1 | DKM | DKM |
+| E21 | RRF | gpt | RRF | DKM | DKM |
+| E21 | RRF | claude | RRF | DKM | DKM |
+| E21 | RRF | gemini | RRF | DKM | XYM |
+| E21 | LR | gpt | LR | DKM | DKM |
+| E21 | LR | claude | LR | DKM | DKM |
+| E21 | LR | gemini | LR | XYM | XYM |
+| E22 | B1 | gpt | B1 | DKM | DKM |
+| E22 | B1 | claude | B1 | DKM | DKM |
+| E22 | B1 | gemini | B1 | DKM | DKM |
+| E22 | L1 | gpt | L1 | DKM | DKM |
+| E22 | L1 | claude | L1 | DKM | DKM |
+| E22 | L1 | gemini | L1 | DKM | DKM |
+| E22 | RRF | gpt | RRF | KKM | KKM |
+| E22 | RRF | claude | RRF | KKM | KKM |
+| E22 | RRF | gemini | RRF | KKM | KKM |
+| E22 | LR | gpt | LR | KKM | KKM |
+| E22 | LR | claude | LR | KKM | KKM |
+| E22 | LR | gemini | LR | KKM | KKM |
