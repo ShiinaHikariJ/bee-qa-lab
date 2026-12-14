@@ -2,7 +2,9 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
-**[最新 P05 · 句内删除与备选回答复核](experiments/P05/results.md)** · [三方复审](experiments/P05/updates.md) · [96 题简单规则对照](experiments/P05/route.md)
+**[最新 P06 · 多证据补齐与条件匹配](experiments/P06/results.md)** · [检索对照](experiments/P06/retrieval.md) · [四条件盲测](experiments/P06/trial.md) · [三方复核](experiments/P06/review.md)
+
+**[P05 · 句内删除与备选回答复核](experiments/P05/results.md)** · [三方复审](experiments/P05/updates.md) · [96 题简单规则对照](experiments/P05/route.md)
 
 **[P04 · 逐句选择与换题复核](experiments/P04/results.md)** · [三方交叉审查](experiments/P04/review.md) · [21 题同句数对照](experiments/P04/replication.md)
 
@@ -37,6 +39,7 @@
 
 | 编号 | 材料 | 状态 | 最需要回答的问题 |
 | --- | --- | --- | --- |
+| P06 | [证据补齐与问答质量](experiments/P06/results.md) · [明细](experiments/P06/matrix.md) | 暂不租卡 | 哪些缺失真的影响回答？ |
 | P05 | [两类错误与旧配置回放](experiments/P05/results.md) · [匿名票表](experiments/P05/votes.md) | 复核完成，暂不租卡 | 何时换答才能保住原本正确的题？ |
 | P04 | [附项越界与必要信息](experiments/P04/results.md) · [匿名评分](experiments/P04/votes.md) | 两批旧答案复核完成，暂不租卡 | 逐句选择比同句数截短多修复了什么？ |
 | P03 | [高难题与候选重选](experiments/P03/results.md) · [试验规则](experiments/P03/protocol.md) | 完成三方验证，暂不租卡 | 能否纠正主判断，又不删掉必要的附加信息？ |
