@@ -2,7 +2,9 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。新先导按[节省额度的协作方式](collaboration/README.md)运行。Gemini 批量作答，Python 计分，GPT 和 Claude 抽查，三方共同审查设计和阶段结论。
 
-**[最新 P10 · 追问、重检与证据补选](experiments/P10/results.md)** · [两轮复算](experiments/P10/compare.md) · [三方复核](experiments/P10/review.md) · [位置对照](experiments/P10/two.md)
+**[最新 P11 · 单图巡检记录查询](experiments/P11/results.md)** · [字段覆盖](experiments/P11/coverage.md) · [三方复核](experiments/P11/review.md) · [代号边界](experiments/P11/keys.md)
+
+**[P10 · 追问、重检与证据补选](experiments/P10/results.md)** · [两轮复算](experiments/P10/compare.md) · [三方复核](experiments/P10/review.md) · [位置对照](experiments/P10/two.md)
 
 **[P09 · 三模块验证与换题复测](experiments/P09/results.md)** · [退步诊断](experiments/P09/losses.md) · [复测逐份票](experiments/P09/rep-votes.md) · [三方复核](experiments/P09/rep-review.md)
 
