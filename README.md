@@ -2,7 +2,9 @@
 
 这里记录养蜂知识问答与蜂箱巡检实验的设计、结果和评审。每轮先独立写意见，再讨论分歧，最后由项目负责人记录决定。
 
-**[最新 P07 · 蜂箱巡检问答的工程组合验证](experiments/P07/results.md)** · [配对复测](experiments/P07/recheck.md) · [论文表述草稿](experiments/P07/interpretation.md) · [补选源码](experiments/P07/implementation.md)
+**[最新 P08 · 外部题验证与低成本检索](experiments/P08/results.md)** · [三方审查](experiments/P08/review.md) · [漏答诊断](experiments/P08/diagnostic.md) · [待办进度](experiments/P08/open.md)
+
+**[P07 · 蜂箱巡检问答的工程组合验证](experiments/P07/results.md)** · [配对复测](experiments/P07/recheck.md) · [论文表述草稿](experiments/P07/interpretation.md) · [补选源码](experiments/P07/implementation.md)
 
 **[P06 · 多证据补齐与条件匹配](experiments/P06/results.md)** · [检索对照](experiments/P06/retrieval.md) · [四条件盲测](experiments/P06/trial.md) · [三方复核](experiments/P06/review.md)
 
