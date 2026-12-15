@@ -1,0 +1,18 @@
+# P14 任务校验
+
+三份设计、四组作答、两份抽查、三份结论共 12 次完整客户端请求，无重试。任务文本合计 30446 字符，不包含客户端系统上下文或返回，不能据此推算真实扣费。输入按角色与提示、输出按缓存正文计算 SHA-256。没有租卡。
+
+| 阶段 | 组 | 模型 | 字符 | 输入摘要 | 返回摘要 |
+| --- | --- | --- | --- | --- | --- |
+| answer | A | gemini-4-neon-high | 4571 | 2451a32bd5c87858d10eea0f400234c1e64e03ba8c7f6892ffef9e5e3f8c76f8 | ed079042d1ea9294a48133e748e04d31d2058e3cf809048422c326cf9e38906d |
+| answer | B | gemini-4-neon-high | 4893 | f130a7ccff519ba5d4f83c518dafc360d5ac30cb52f0bcdc60251022455821fe | afda2184be2e3f23d19788f4dd28660c5b8374f5dabd4b68fd39078ebee1765a |
+| answer | L | gemini-4-neon-high | 6833 | abebf6e4f4f9feac3ea7805380bea53be412c71a56d1374d55fcc75203c111ce | 3a63968bea05358b367ba44b84aa27a39802742b5bb9b70e5031389602611273 |
+| answer | S | gemini-4-neon-high | 4573 | 91a5f129a0a43c635db557c811dff1e72384ee8fe8c6637ec74fb8eefeecb44a | 699bcac34b48d16b62b685e030f32360aa3306a0d77177e7c0edce15bd0bf5ca |
+| audit | 0 | claude-opus-5-5 | 1386 | 3ab51fbd257bbb8f9c1bf0ff614ad1614039f3ca4c93f79921fad94dcfbd0665 | ebac754989fba8eea2ae0c710b13636559fb5b2b28c6aa254904b6f5d67bb9df |
+| audit | 0 | gpt-6.3-astra | 1386 | 09718597d379678095fe1c1b5c451fdc9a2d591b026179c1636f69bc07770dbb | 9e5e555efdc5b321a3e2ae913b86d98de1d0e0f41435556019eaab3e78e3c5a3 |
+| conclusion | 0 | claude-opus-5-5 | 1974 | 51d830183dad8e2e4dd62975996a23c035b5cac56142fdc7717236bade109485 | 4fa2302e4ebb593c814a3c6459fef2e1d63a915b42dec1ed811dd651bfcdf707 |
+| conclusion | 0 | gemini-4-neon-high | 1974 | 02a3569c3c0681b7f84dfa73521bac0b1bc698d3a6ea832cc815fd0c433c8560 | 16a1ec23dbdb44c66828325394306803956c4ddca264bec7d5a517446bafdae4 |
+| conclusion | 0 | gpt-6.3-astra | 1974 | 90815997e311ebab7100feb70d3fc90992c2c565ec8c7d54d6e707e50280f261 | 01839693a102fcb238f85de26e14e3d053609deafd3b58f05e7c7854b0bef619 |
+| design | 0 | claude-opus-5-5 | 294 | a218acfb1635dffed949db1192c109f771a3980072c10c7ee8bc48ff2759e7cf | 635d89588f8aea5022a50c67608363eefe6ce3b8447df3e066843180031a6835 |
+| design | 0 | gemini-4-neon-high | 294 | 9d3ae761b57a1e28f2052423c01440a8e4f8d4f025351d64de46534be2875f60 | de492093fa7f07595c430fe916a8f429da3e9242276a13d5173f9f94e3dbeb34 |
+| design | 0 | gpt-6.3-astra | 294 | 39daa0af08d3969d6f295909713860ed3a1d682df4ad5fbf624e3aca0586fd7d | 24a56f5f3aea8eee2c68c01c3fbc9eb76b9266bd8e136c04f624691fc43090d1 |
